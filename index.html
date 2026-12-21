@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gurneet, I’m sorry</title>
+<meta name="claude:search" content="A personal apology letter to Gurneet. Tap the button to reveal a promise. A soft plum and marigold page with a handwritten-style heading.">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Lora:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7e9ee;--ink:#3d1634;--accent:#e59a12;--btn:#3d1634;--btntext:#fff;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#2a1024;--ink:#fbe8ef;--accent:#ffbe3d;--btn:#ffbe3d;--btntext:#2a1024;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#2a1024;--ink:#fbe8ef;--accent:#ffbe3d;--btn:#ffbe3d;--btntext:#2a1024;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.1rem/1.75 Lora,Georgia,serif}
+main{max-width:32rem;margin:auto;padding:3rem 1.5rem}
+h1{font:600 clamp(3rem,13vw,4.8rem)/1 Caveat,cursive;margin:0 0 1.5rem}
+button{font:inherit;background:var(--btn);color:var(--btntext);border:0;border-radius:2rem;padding:.7rem 1.6rem;cursor:pointer}
+button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+#more{border-top:2px solid var(--accent);margin-top:2rem}
+</style>
+</head>
+<body>
+<main>
+<h1>Gurneet, I’m so sorry</h1>
+<p>I know I made some mistakes, and I hurt you. I’m not going to make excuses for them.</p>
+<p>You mean so much to me. I miss your smile, our talks and the way an ordinary day feels special with you.</p>
+<p>I promise to listen better, to be honest with you and to work hard so those mistakes don’t happen again.</p>
+<button id="b" aria-expanded="false">One more thing</button>
+<div id="more" hidden>
+<p>I want you in my life for always. Please don’t leave me. Will you give me a chance to show you, through what I do, that I mean this?</p>
+<p>Take all the time you need. I’m here.</p>
+<p><em>Yours, with all my heart ❤️</em></p>
+</div>
+</main>
+<script>
+document.getElementById('b').onclick=function(){document.getElementById('more').hidden=false;this.hidden=true};
+</script>
+</body>
+</html>
